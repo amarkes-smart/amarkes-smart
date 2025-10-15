@@ -1,11 +1,11 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=000000&background=FFFFFF00&width=435&lines=Full+Stack+web+and+mobile;%2B+15+years+of+experience;Engenheiro+de+Software+Senior)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=cecece&background=FFFFFF00&width=435&lines=Full+Stack+web+and+mobile;%2B+15+years+of+experience;Engenheiro+de+Software+Senior)](https://git.io/typing-svg)
 
 --- 
 
-<img src="https://img.shields.io/static/v1?label=Overview&message=amarkes&color=f8efd4&style=for-the-badge&logo=GitHub" alt="GitHub badge">
+<img src="https://img.shields.io/static/v1?label=Overview&message=amarkes-smart&color=f8efd4&style=for-the-badge&logo=GitHub" alt="GitHub badge">
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=amarkes" alt="amarkes" />
+  <img src="https://github-profile-trophy.vercel.app/?username=amarkes-smart" alt="amarkes-smart" />
 </a>
 
 --- 
@@ -121,15 +121,15 @@ Sou desenvolvedor full stack com foco em construir produtos digitais completos, 
 
 ## ⭐ GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amarkes&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amarkes-smart&show_icons=true)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=amarkes&hide=html&layout=compact&theme=dracula)](https://github.com/amarkes/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=amarkes-smart&hide=html&layout=compact&theme=dracula)](https://github.com/amarkes-smart/github-readme-stats)
 
-<a href="https://github.com/amarkes/github-readme-activity-graph"><img alt="amarkes Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=amarkes&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" /></a>
+<a href="https://github.com/amarkes-smart/github-readme-activity-graph"><img alt="amarkes-smart Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=amarkes-smart&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" /></a>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amarkes&" alt="amarkes" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amarkes-smart&" alt="amarkes-smart" /></p>
 
-- [GitHub readme stats](https://github.com/amarkes/github-readme-stats)
+- [GitHub readme stats](https://github.com/amarkes-smart/github-readme-stats)
 
 
 --- 
